@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MbuniSoko</string>
+    <string name="title_sunshine">Sunshine Technologies</string>
+    <string name="subtitle_future">The future of tech starts here</string>
+    <string name="btn_signin">Sign In</string>
+    <string name="btn_signup">Create Account</string>
+    <string name="terms_agreement">By continuing, you agree to our Terms</string>
+    <string name="logo_desc">Company Logo</string>
+</resources>

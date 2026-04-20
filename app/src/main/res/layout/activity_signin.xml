@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/pexels_rubaitulazad_15846497"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    tools:context=".SigninActivity">
+
+    <!-- This spacer pushes the buttons away from the top -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SigninActivity"
+        android:textSize="40sp"
+        android:textStyle="italic"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#F80505"
+
+        android:textAlignment="center"
+        android:fontFamily="sans-serif"/>
+
+    <!-- This spacer pushes the buttons away from the top -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.5" />
+    <androidx.cardview.widget.CardView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!--            username goes here -->
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=" 📧 Enter Email"
+            android:background="@drawable/editshape"
+            android:textColorHint="#0F0128"
+            android:layout_marginTop="20dp"
+            android:id="@+id/email"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=" 🔑 Enter Password"
+            android:background="@drawable/editshape"
+            android:textColorHint="#0F0128"
+            android:layout_marginTop="20dp"
+            android:id="@+id/password"
+            android:inputType="textPassword"/>
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign in"
+            android:layout_marginTop="20dp"
+            android:id="@+id/signin"
+            android:textColor="#FFFFFF"/>
+        <!-- This bottom spacer lifts the buttons to be more towards the center -->
+
+
+
+
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="4" />
+
+</LinearLayout>

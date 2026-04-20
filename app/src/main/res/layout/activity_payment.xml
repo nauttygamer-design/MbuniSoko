@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+
+    tools:context=".PaymentActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Payment"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#0D0000"
+        android:backgroundTint="#202df8"
+
+        android:textAlignment="textStart"
+        android:fontFamily="sans-serif"/>
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        app:cardElevation="10dp"
+        android:background="@color/text_main"
+        app:cardCornerRadius="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/text_main"
+            android:padding="10dp">
+
+<!--            product name goes here -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Product Name"
+                android:padding="10dp"
+                android:id="@+id/product_name"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+<!--            product  image goes here -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:src="@drawable/pexels_rubaitulazad_15846497"
+                android:scaleType="centerCrop"
+                android:id="@+id/product_photo"/>
+
+<!--            product cost goes here -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Product Cost"
+                android:id="@+id/product_cost"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+<!--            phone goes here -->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Phone 254******"
+                android:background="@drawable/editshape"
+                android:textColorHint="#000000"
+                android:textColor="@color/black"
+                android:layout_marginTop="10dp"
+                android:id="@+id/phone"/>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Purchase Now"
+                android:layout_marginTop="10dp"
+                android:id="@+id/pay"/>
+
+
+        </LinearLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</LinearLayout>
